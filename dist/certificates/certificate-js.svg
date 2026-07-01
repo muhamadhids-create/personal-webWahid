@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#2f3d4d"/>
+  <rect x="42" y="36" width="1316" height="828" fill="#fff"/>
+  <rect x="96" y="92" width="1120" height="730" fill="#fbfdff" stroke="#2f3d4d" stroke-width="4"/>
+  <path d="M1038 0h230v468l-115 108-115-108z" fill="#2f3d4d"/>
+  <text x="1080" y="78" fill="#fff" font-family="Arial" font-size="34" font-weight="700">SERTIFIKAT</text>
+  <text x="1072" y="126" fill="#fff" font-family="Arial" font-size="34" font-weight="700">KOMPETENSI</text>
+  <text x="1076" y="174" fill="#fff" font-family="Arial" font-size="34" font-weight="700">KELULUSAN</text>
+  <text x="138" y="178" fill="#2f3d4d" font-family="Arial" font-size="68" font-weight="700">dicoding</text>
+  <rect x="138" y="272" width="190" height="48" rx="4" fill="#2f3d4d"/>
+  <text x="158" y="305" fill="#fff" font-family="Arial" font-size="26" font-weight="700">2VX3K228NXYQ</text>
+  <text x="138" y="362" fill="#2f3d4d" font-family="Arial" font-size="28">Diberikan kepada</text>
+  <text x="138" y="420" fill="#67d4d2" font-family="Arial" font-size="44" font-weight="700">Muhammad Nur Wahidin</text>
+  <text x="138" y="500" fill="#2f3d4d" font-family="Arial" font-size="28">Atas kelulusannya pada kelas</text>
+  <text x="138" y="558" fill="#67d4d2" font-family="Arial" font-size="36" font-weight="700">Belajar Dasar Pemrograman JavaScript</text>
+  <text x="138" y="700" fill="#2f3d4d" font-family="Arial" font-size="26">12 Januari 2025</text>
+  <text x="1000" y="782" fill="#2f3d4d" font-family="Arial" font-size="24">dicoding.com/certificates/2VX3K228NXYQ</text>
+</svg>
